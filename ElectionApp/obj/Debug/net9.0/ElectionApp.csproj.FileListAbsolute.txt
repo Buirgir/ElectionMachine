@@ -1,0 +1,14 @@
+C:\Users\viktor.lindhardsen\Documents\.Programering 2\ElectionMachine\ElectionApp\bin\Debug\net9.0\ElectionApp.exe
+C:\Users\viktor.lindhardsen\Documents\.Programering 2\ElectionMachine\ElectionApp\bin\Debug\net9.0\ElectionApp.deps.json
+C:\Users\viktor.lindhardsen\Documents\.Programering 2\ElectionMachine\ElectionApp\bin\Debug\net9.0\ElectionApp.runtimeconfig.json
+C:\Users\viktor.lindhardsen\Documents\.Programering 2\ElectionMachine\ElectionApp\bin\Debug\net9.0\ElectionApp.dll
+C:\Users\viktor.lindhardsen\Documents\.Programering 2\ElectionMachine\ElectionApp\bin\Debug\net9.0\ElectionApp.pdb
+C:\Users\viktor.lindhardsen\Documents\.Programering 2\ElectionMachine\ElectionApp\obj\Debug\net9.0\ElectionApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viktor.lindhardsen\Documents\.Programering 2\ElectionMachine\ElectionApp\obj\Debug\net9.0\ElectionApp.AssemblyInfoInputs.cache
+C:\Users\viktor.lindhardsen\Documents\.Programering 2\ElectionMachine\ElectionApp\obj\Debug\net9.0\ElectionApp.AssemblyInfo.cs
+C:\Users\viktor.lindhardsen\Documents\.Programering 2\ElectionMachine\ElectionApp\obj\Debug\net9.0\ElectionApp.csproj.CoreCompileInputs.cache
+C:\Users\viktor.lindhardsen\Documents\.Programering 2\ElectionMachine\ElectionApp\obj\Debug\net9.0\ElectionApp.dll
+C:\Users\viktor.lindhardsen\Documents\.Programering 2\ElectionMachine\ElectionApp\obj\Debug\net9.0\refint\ElectionApp.dll
+C:\Users\viktor.lindhardsen\Documents\.Programering 2\ElectionMachine\ElectionApp\obj\Debug\net9.0\ElectionApp.pdb
+C:\Users\viktor.lindhardsen\Documents\.Programering 2\ElectionMachine\ElectionApp\obj\Debug\net9.0\ElectionApp.genruntimeconfig.cache
+C:\Users\viktor.lindhardsen\Documents\.Programering 2\ElectionMachine\ElectionApp\obj\Debug\net9.0\ref\ElectionApp.dll
