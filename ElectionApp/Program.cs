@@ -15,12 +15,10 @@ Console.WriteLine("how many people are going to vote");
 int voterCount = int.Parse(Console.ReadLine());
 Console.WriteLine(voterCount);
 int votesPlaced = 0;
-while(voterCount >= votesPlaced)
+while(voterCount > votesPlaced)
 {
     cheating = false;
     votesPlaced++;
-    Console.WriteLine($"votesplaced: {votesPlaced}");
-    Console.WriteLine(voterCount >= votesPlaced);
     int voteInt;
     Console.WriteLine("Welcome to the election");
     Console.WriteLine("What is your social security number");
@@ -41,9 +39,10 @@ while(voterCount >= votesPlaced)
         {
             Console.WriteLine($"{i}. {partiesList[i].name}");
         }
+        Console.WriteLine($"{partiesList.Count + 1}. Other party");
         Console.WriteLine("Enter the number corresponsing to the party you wish to vote for");
         string vote = Console.ReadLine();
-        int maxNumber = partiesList.Count + 1;
+        int maxNumber = partiesList.Count + 2;
         while(!int.TryParse(vote, out voteInt) && voteInt !<= maxNumber && voteInt !>= 0)
         {
             Console.WriteLine("Invalid option, Please try again");
@@ -68,7 +67,8 @@ while(voterCount >= votesPlaced)
             }
             if(addParty == true)
             {
-                Parties addedParty = new Parties() {name = newPartyName, votes = 0};
+                Parties addedParty = new Parties() {name = newPartyName, votes = 1};
+                partiesList.Add(addedParty);
             }
         }
     }
@@ -89,6 +89,20 @@ for (int i = 0; i < SSN.Count; i++)
     SSN[i] = "";
 }
 
+int previousmax = 0;
+List<int> currentWinningParty = [];
+for (int i = 0; i < partiesList.Count; i++)
+{
+    if(partiesList[i].votes > previousmax)
+        currentWinningParty = [i];
+        previousmax = partiesList[i].votes;
+    if(partiesList[i].votes == previousmax)
+        currentWinningParty.Add(i);
+}
+for (int i = 0; i < currentWinningParty.Count; i++)
+{
+    Console.WriteLine($"The winner of this ellection is {partiesList[i].name}");
+}
 Console.ReadLine();
 
 

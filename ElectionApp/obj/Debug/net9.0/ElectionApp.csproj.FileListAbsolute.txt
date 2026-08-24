@@ -12,3 +12,4 @@ C:\Users\viktor.lindhardsen\Documents\.Programering 2\ElectionMachine\ElectionAp
 C:\Users\viktor.lindhardsen\Documents\.Programering 2\ElectionMachine\ElectionApp\obj\Debug\net9.0\ElectionApp.pdb
 C:\Users\viktor.lindhardsen\Documents\.Programering 2\ElectionMachine\ElectionApp\obj\Debug\net9.0\ElectionApp.genruntimeconfig.cache
 C:\Users\viktor.lindhardsen\Documents\.Programering 2\ElectionMachine\ElectionApp\obj\Debug\net9.0\ref\ElectionApp.dll
+C:\Users\viktor.lindhardsen\Documents\.Programering 2\ElectionMachine\ElectionApp\obj\Debug\net9.0\ElectionApp.sourcelink.json
